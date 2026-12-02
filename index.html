@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home/X</title>
+    <link rel="shortcut icon" href="//abs.twimg.com/favicons/twitter.3.ico">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+    <link rel="stylesheet" href="css/output.css">
+</head>
+
+<body class="bg-black text-white font-public_sans">
+    <div class="flex md:container mx-auto my-0">
+        <div class="first w-16 md:w-100">
+
+            <div class="sidebar flex md:items-end flex-col sticky top-0">
+                <div class="logo invert mt-4 mb-3 self-start mx-2 md:mx-37">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"
+                        class="w-7.5 m-auto r-4qtqp9 r-yyyyoo r-dnmrzs r-bnwqim r-lrvibr r-m6rgpd r-lrsllp r-1nao33i r-16y2uox r-8kz0gk">
+                        <g>
+                            <path
+                                d="M21.742 21.75l-7.563-11.179 7.056-8.321h-2.456l-5.691 6.714-4.54-6.714H2.359l7.29 10.776L2.25 21.75h2.456l6.035-7.118 4.818 7.118h6.191-.008zM7.739 3.818L18.81 20.182h-2.447L5.29 3.818h2.447z">
+                            </path>
+                        </g>
+                    </svg>
+                </div>
+                <ul class="flex flex-col text-[19px] space-y- md:px-32 w-full">
+                    <li
+                        class="flex md:justify-start items-center gap-5 justify-center md:w-fit hover:bg-[#181818] hover:cursor-pointer px-0 md:px-5 py-2.5 hover:rounded-full">
+                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M21.591 7.146L12.52 1.157c-.316-.21-.724-.21-1.04 0l-9.071 5.99c-.26.173-.409.456-.409.757v13.183c0 .502.418.913.929.913H9.14c.51 0 .929-.41.929-.913v-7.075h3.909v7.075c0 .502.417.913.928.913h6.165c.511 0 .929-.41.929-.913V7.904c0-.301-.158-.584-.408-.758z"
+                                fill="#ffffff">
+                            </path>
+                        </svg><span class="hidden md:block">Home</span>
+                    </li>
+                    <li
+                        class="flex md:justify-start items-center gap-5 justify-center md:w-fit hover:bg-[#181818] hover:cursor-pointer px-0 md:px-5 py-2.5 hover:rounded-full">
+                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M10.25 3.75c-3.59 0-6.5 2.91-6.5 6.5s2.91 6.5 6.5 6.5c1.795 0 3.419-.726 4.596-1.904 1.178-1.177 1.904-2.801 1.904-4.596 0-3.59-2.91-6.5-6.5-6.5zm-8.5 6.5c0-4.694 3.806-8.5 8.5-8.5s8.5 3.806 8.5 8.5c0 1.986-.682 3.815-1.824 5.262l4.781 4.781-1.414 1.414-4.781-4.781c-1.447 1.142-3.276 1.824-5.262 1.824-4.694 0-8.5-3.806-8.5-8.5z"
+                                fill="#ffffff">
+                            </path>
+                        </svg>
+                        <span class="hidden md:block">Explore</span>
+                    </li>
+                    <li
+                        class="flex md:justify-start items-center gap-5 justify-center md:w-fit hover:bg-[#181818] hover:cursor-pointer px-0 md:px-5 py-2.5 hover:rounded-full">
+                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M19.993 9.042C19.48 5.017 16.054 2 11.996 2s-7.49 3.021-7.999 7.051L2.866 18H7.1c.463 2.282 2.481 4 4.9 4s4.437-1.718 4.9-4h4.236l-1.143-8.958zM12 20c-1.306 0-2.417-.835-2.829-2h5.658c-.412 1.165-1.523 2-2.829 2zm-6.866-4l.847-6.698C6.364 6.272 8.941 4 11.996 4s5.627 2.268 6.013 5.295L18.864 16H5.134z"
+                                fill="#ffffff"></path>
+                        </svg><span class="hidden md:block">Notifications</span>
+                    </li>
+                    <li
+                        class="flex md:justify-start items-center gap-5 justify-center md:w-fit hover:bg-[#181818] hover:cursor-pointer px-0 md:px-5 py-2.5 hover:rounded-full">
+                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M10 4c-1.105 0-2 .9-2 2s.895 2 2 2 2-.9 2-2-.895-2-2-2zM6 6c0-2.21 1.791-4 4-4s4 1.79 4 4-1.791 4-4 4-4-1.79-4-4zm13 4v3h2v-3h3V8h-3V5h-2v3h-3v2h3zM3.651 19h12.698c-.337-1.8-1.023-3.21-1.945-4.19C13.318 13.65 11.838 13 10 13s-3.317.65-4.404 1.81c-.922.98-1.608 2.39-1.945 4.19zm.486-5.56C5.627 11.85 7.648 11 10 11s4.373.85 5.863 2.44c1.477 1.58 2.366 3.8 2.632 6.46l.11 1.1H1.395l.11-1.1c.266-2.66 1.155-4.88 2.632-6.46z"
+                                fill="#ffffff"></path>
+                        </svg><span class="hidden md:block">Follow</span>
+                    </li>
+                    <li
+                        class="flex md:justify-start items-center gap-5 justify-center md:w-fit hover:bg-[#181818] hover:cursor-pointer px-0 md:px-5 py-2.5 hover:rounded-full">
+                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M20.7 11.7c0-4.48-3.844-8.2-8.699-8.2-4.854 0-8.698 3.72-8.698 8.2v.015l-.001.014c-.02.667.09 1.225.25 1.767.083.28.176.545.276.839.098.285.202.595.288.918.177.663.284 1.401.156 2.271-.086.582-.274 1.191-.582 1.855 1.264.375 2.55.053 4.013-.599l.455-.203.437.242c1.07.594 1.917 1.08 3.406 1.08 4.855 0 8.7-3.72 8.7-8.199zm2 0c0 5.683-4.84 10.2-10.699 10.2-1.784 0-2.96-.555-3.95-1.095-1.876.768-4.02 1.2-6.245-.075l-.885-.505.524-.875c.54-.904.77-1.581.848-2.118.078-.526.02-.98-.11-1.463-.066-.25-.15-.502-.247-.788-.095-.277-.204-.59-.301-.92-.199-.674-.36-1.449-.332-2.39C1.322 6.002 6.154 1.5 12.002 1.5c5.859 0 10.7 4.518 10.7 10.2z"
+                                fill="#ffffff"></path>
+                        </svg>
+                        <span class="hidden md:block">Chat</span>
+                    </li>
+                    <li
+                        class="flex md:justify-start items-center gap-5 justify-center md:w-fit hover:bg-[#181818] hover:cursor-pointer px-0 md:px-5 py-2.5 hover:rounded-full">
+                        <span>
+                            <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="27" height="27"
+                                viewBox="0 0 48 48" style="fill:#FFFFFF;">
+                                <path
+                                    d="M18.542 30.532l15.956-11.776c.783-.576 1.902-.354 2.274.545 1.962 4.728 1.084 10.411-2.819 14.315-3.903 3.901-9.333 4.756-14.299 2.808l-5.423 2.511c7.778 5.315 17.224 4 23.125-1.903 4.682-4.679 6.131-11.058 4.775-16.812l.011.011c-1.966-8.452.482-11.829 5.501-18.735C47.759 1.332 47.88 1.166 48 1l-6.602 6.599V7.577l-22.86 22.958M15.248 33.392c-5.582-5.329-4.619-13.579.142-18.339 3.521-3.522 9.294-4.958 14.331-2.847l5.412-2.497c-.974-.704-2.224-1.46-3.659-1.994-6.478-2.666-14.238-1.34-19.505 3.922C6.904 16.701 5.31 24.488 8.045 31.133c2.044 4.965-1.307 8.48-4.682 12.023C2.164 44.411.967 45.67 0 47l15.241-13.608">
+                                </path>
+                            </svg></span> <span class="hidden md:block"> Grok</span>
+                    </li>
+                    <li
+                        class="flex md:justify-start items-center gap-5 justify-center md:w-fit hover:bg-[#181818] hover:cursor-pointer px-0 md:px-5 py-2.5 hover:rounded-full">
+                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M4 4.5C4 3.12 5.119 2 6.5 2h11C18.881 2 20 3.12 20 4.5v18.44l-8-5.71-8 5.71V4.5zM6.5 4c-.276 0-.5.22-.5.5v14.56l6-4.29 6 4.29V4.5c0-.28-.224-.5-.5-.5h-11z"
+                                fill="#ffffff"></path>
+                        </svg>
+                        <span class="hidden md:block">Booksmarks</span>
+                    </li>
+                    <li
+                        class="flex md:justify-start items-center gap-5 justify-center md:w-fit hover:bg-[#181818] hover:cursor-pointer px-0 md:px-5 py-2.5 hover:rounded-full">
+                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M21.742 21.75l-7.563-11.179 7.056-8.321h-2.456l-5.691 6.714-4.54-6.714H2.359l7.29 10.776L2.25 21.75h2.456l6.035-7.118 4.818 7.118h6.191-.008zM7.739 3.818L18.81 20.182h-2.447L5.29 3.818h2.447z"
+                                fill="#ffffff"></path>
+                        </svg>
+                        <span class="hidden md:block">Premium</span>
+                        <div
+                            class="text-[13px] text-[#ffffff] bg-[#1d9bf0] w-16 flex justify-center items-center rounded-[4px] hidden md:flex">
+                            <span>50% off</span>
+                        </div>
+                    </li>
+                    <li
+                        class="flex md:justify-start items-center gap-5 justify-center md:w-fit hover:bg-[#181818] hover:cursor-pointer px-0 md:px-5 py-2.5 hover:rounded-full">
+                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M5.651 19h12.698c-.337-1.8-1.023-3.21-1.945-4.19C15.318 13.65 13.838 13 12 13s-3.317.65-4.404 1.81c-.922.98-1.608 2.39-1.945 4.19zm.486-5.56C7.627 11.85 9.648 11 12 11s4.373.85 5.863 2.44c1.477 1.58 2.366 3.8 2.632 6.46l.11 1.1H3.395l.11-1.1c.266-2.66 1.155-4.88 2.632-6.46zM12 4c-1.105 0-2 .9-2 2s.895 2 2 2 2-.9 2-2-.895-2-2-2zM8 6c0-2.21 1.791-4 4-4s4 1.79 4 4-1.791 4-4 4-4-1.79-4-4z"
+                                fill="#ffffff"></path>
+                        </svg>
+                        <span class="hidden md:block">Profile</span>
+                    </li>
+                    <li
+                        class="flex md:justify-start items-center gap-5 justify-center md:w-fit hover:bg-[#181818] hover:cursor-pointer px-0 md:px-5 py-2.5 hover:rounded-full">
+                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M3.75 12c0-4.56 3.69-8.25 8.25-8.25s8.25 3.69 8.25 8.25-3.69 8.25-8.25 8.25S3.75 16.56 3.75 12zM12 1.75C6.34 1.75 1.75 6.34 1.75 12S6.34 22.25 12 22.25 22.25 17.66 22.25 12 17.66 1.75 12 1.75zm-4.75 11.5c.69 0 1.25-.56 1.25-1.25s-.56-1.25-1.25-1.25S6 11.31 6 12s.56 1.25 1.25 1.25zm9.5 0c.69 0 1.25-.56 1.25-1.25s-.56-1.25-1.25-1.25-1.25.56-1.25 1.25.56 1.25 1.25 1.25zM13.25 12c0 .69-.56 1.25-1.25 1.25s-1.25-.56-1.25-1.25.56-1.25 1.25-1.25 1.25.56 1.25 1.25z"
+                                fill="#ffffff"></path>
+                        </svg><span class="hidden md:block">More</span>
+                    </li>
+                    <li>
+                        <div class="button w-full text-center my-4">
+                            <button
+                                class="hidden md:block bg-white px-25 text-[17px] rounded-full py-3 text-black font-bold cursor-pointer">Post</button>
+                            <button class="md:hidden bg-white px-2 text-xl rounded-full py-2 text-white">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M23 3c-6.62-.1-10.38 2.421-13.05 6.03C7.29 12.61 6 17.331 6 22h2c0-1.007.07-2.012.19-3H12c4.1 0 7.48-3.082 7.94-7.054C22.79 10.147 23.17 6.359 23 3zm-7 8h-1.5v2H16c.63-.016 1.2-.08 1.72-.188C16.95 15.24 14.68 17 12 17H8.55c.57-2.512 1.57-4.851 3-6.78 2.16-2.912 5.29-4.911 9.45-5.187C20.95 8.079 19.9 11 16 11zM4 9V6H1V4h3V1h2v3h3v2H6v3H4z"
+                                        fill="black"></path>
+                                </svg>
+                            </button>
+                        </div>
+                    </li>
+                </ul>
+
+                <div class="userprofile w-full mt-3 justify-end mx-2 hidden md:flex">
+                    <div
+                        class="item p-3 items-center gap-3 justify-end mx- flex hover:bg-[#181818] cursor-pointer rounded-full w-fit text-[15px]">
+                        <div class="p1"><img class="w-10" src="assets/Profile.png" alt="Dario"></div>
+                        <div class="p2 mr-5">
+                            <div class="font-bold">Chaos Andromeda</div>
+                            <div class="text-gray-500">@YourFather13911</div>
+                        </div>
+                        <div class="p3 text-xl">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M3 12c0-1.1.9-2 2-2s2 .9 2 2-.9 2-2 2-2-.9-2-2zm9 2c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm7 0c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2z"
+                                    fill="#ffffff"></path>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="userprofile w-full justify-end md:hidden">
+                    <div
+                        class="flex md:justify-start items-center gap-5 justify-center md:w-fit hover:bg-[#181818] hover:cursor-pointer px-0 md:px-5 py-2.5 hover:rounded-full">
+                        <img class="w-10" src="assets/Profile.png" alt="Dario"></div>
+                </div>
+            </div>
+        </div>
+        <div class="second w-full border-[1px] border-x-gray-800 border-y-black">
+            <div class="top flex p-3 sticky top-0 bg-black backdrop-blur-3xl opacity-80">
+                <div class="absolute w-15 h-1 rounded-full bg-blue-600 bottom-0 left-[20.7%] z-10"></div>
+                <div class="left bg-red-3001 w-1/2 flex justify-center font-bold text-[15px]">For you</div>
+                <div class="right bg-green-3001 w-1/2 flex justify-center font-bold text-[15px] text-[#71767b]">
+                    Following</div>
+                <!-- <div class="settings mx-2">
+                    <span class="text-3xl material-symbols-outlined">
+                        settings
+                    </span>
+                </div> -->
+            </div>
+            <div class="h-[1px] w-full bg-gray-600"></div>
+            <div class="whatishapp flex gap-4 my-3">
+                <div class="img m-2 w-12">
+                    <img src="assets/Profile.png" alt="">
+                </div>
+                <div class="w-full">
+                    <input class="w-full h-7 my-2 text-xl bg-black outline-none text-white" type="text"
+                        placeholder="What is happening?!">
+                    <!-- <div class="text-blue-400 flex items-center gap-1 w-full my-4">
+                        <span class="material-symbols-outlined">
+                            globe_uk
+                        </span>
+                        <span class="font-bold">Everyone can reply</span>
+                    </div> -->
+                    <!-- <div class="w-[90%] h-[0.2px] bg-gray-700 my-3"></div> -->
+                    <div class="flex justify-between">
+                        <div class="blueicons flex gap-2 text-blue-400 items-center">
+                            <span class="material-symbols-outlined cursor-pointer">
+                                imagesmode
+                            </span>
+                            <span class="material-symbols-outlined cursor-pointer">
+                                gif_box
+                            </span>
+                            <span class="material-symbols-outlined cursor-pointer">
+                                ballot
+                            </span>
+                            <span class="material-symbols-outlined cursor-pointer">
+                                sentiment_satisfied
+                            </span>
+                            <span class="material-symbols-outlined cursor-pointer">
+                                calendar_clock
+                            </span>
+                            <span class="material-symbols-outlined cursor-pointer">
+                                location_on
+                            </span>
+                        </div>
+                        <div class="postbtn">
+                            <button
+                                class="bg-[#787a7a] px-5 mx-5 text-[15px] rounded-full py-2 text-black font-bold">Post</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div
+                class="text-[#1d9bf0] flex justify-center items-center border-[2px] border-y-gray-600 border-x-0 border-b-0 cursor-pointer">
+                <span class="my-3">Show 525 posts</span>
+            </div>
+
+            <div class="posts">
+                <div class="post border-[1px] border-y-gray-600 border-x-0 border-b-0">
+                    <div class="flex">
+                        <div class="image m-3">
+                            <img class="w-16" src="assets/Person (6).png" alt="">
+                        </div>
+                        <div class="content my-3">
+                            <div class="flex">
+                                <span class="font-bold text-white hover:underline cursor-pointer">
+                                    Elon Musk
+                                </span>
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M20.396 11c-.018-.646-.215-1.275-.57-1.816-.354-.54-.852-.972-1.438-1.246.223-.607.27-1.264.14-1.897-.131-.634-.437-1.218-.882-1.687-.47-.445-1.053-.75-1.687-.882-.633-.13-1.29-.083-1.897.14-.273-.587-.704-1.086-1.245-1.44S11.647 1.62 11 1.604c-.646.017-1.273.213-1.813.568s-.969.854-1.24 1.44c-.608-.223-1.267-.272-1.902-.14-.635.13-1.22.436-1.69.882-.445.47-.749 1.055-.878 1.688-.13.633-.08 1.29.144 1.896-.587.274-1.087.705-1.443 1.245-.356.54-.555 1.17-.574 1.817.02.647.218 1.276.574 1.817.356.54.856.972 1.443 1.245-.224.606-.274 1.263-.144 1.896.13.634.433 1.218.877 1.688.47.443 1.054.747 1.687.878.633.132 1.29.084 1.897-.136.274.586.705 1.084 1.246 1.439.54.354 1.17.551 1.816.569.647-.016 1.276-.213 1.817-.567s.972-.854 1.245-1.44c.604.239 1.266.296 1.903.164.636-.132 1.22-.447 1.68-.907.46-.46.776-1.044.908-1.681s.075-1.299-.165-1.903c.586-.274 1.084-.705 1.439-1.246.354-.54.551-1.17.569-1.816zM9.662 14.85l-3.429-3.428 1.293-1.302 2.072 2.072 4.4-4.794 1.347 1.246z"
+                                        fill="#1d9bf0"></path>
+                                </svg>
+                                <span class="text-gray-500">@elonmusk · Apr 12</span>
+                            </div>
+                            <div>What happened to all the Tesla killers that legacy press and hedge fund short sellers
+                                predicted were coming? 🤔</div>
+                            <div class="postimg m-4 ml-0">
+                                <img class="rounded-xl"
+                                    src="https://pbs.twimg.com/media/HFzAWr5WsAEOqMo?format=jpg&name=900x900" alt="">
+                            </div>
+                            <div class="icons justify-between flex mx-4 my-4 text-sm text-gray-600">
+                                <div
+                                    class="icon flex items-center justify-center hover:text-blue-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+                                    <span class="material-symbols-outlined">
+                                        chat_bubble
+                                    </span> 1k
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center hover:text-green-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+                                    <span class="material-symbols-outlined">
+                                        repeat
+                                    </span> 1k
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center hover:text-pink-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+                                    <span class="material-symbols-outlined">
+                                        favorite
+                                    </span> 1k
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center hover:text-blue-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+                                    <span class="material-symbols-outlined">
+                                        bar_chart
+                                    </span> 1k
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="post border-[1px] border-y-gray-600 border-x-0 border-b-0">
+                    <div class="flex">
+                        <div class="image m-3">
+                            <img class="w-30" src="assets/Person (1).png" alt="">
+                        </div>
+                        <div class="content my-3">
+                            <div class="flex">
+                                <span class="font-bold text-white hover:underline cursor-pointer">
+                                    Sam Altman
+                                </span>
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M20.396 11c-.018-.646-.215-1.275-.57-1.816-.354-.54-.852-.972-1.438-1.246.223-.607.27-1.264.14-1.897-.131-.634-.437-1.218-.882-1.687-.47-.445-1.053-.75-1.687-.882-.633-.13-1.29-.083-1.897.14-.273-.587-.704-1.086-1.245-1.44S11.647 1.62 11 1.604c-.646.017-1.273.213-1.813.568s-.969.854-1.24 1.44c-.608-.223-1.267-.272-1.902-.14-.635.13-1.22.436-1.69.882-.445.47-.749 1.055-.878 1.688-.13.633-.08 1.29.144 1.896-.587.274-1.087.705-1.443 1.245-.356.54-.555 1.17-.574 1.817.02.647.218 1.276.574 1.817.356.54.856.972 1.443 1.245-.224.606-.274 1.263-.144 1.896.13.634.433 1.218.877 1.688.47.443 1.054.747 1.687.878.633.132 1.29.084 1.897-.136.274.586.705 1.084 1.246 1.439.54.354 1.17.551 1.816.569.647-.016 1.276-.213 1.817-.567s.972-.854 1.245-1.44c.604.239 1.266.296 1.903.164.636-.132 1.22-.447 1.68-.907.46-.46.776-1.044.908-1.681s.075-1.299-.165-1.903c.586-.274 1.084-.705 1.439-1.246.354-.54.551-1.17.569-1.816zM9.662 14.85l-3.429-3.428 1.293-1.302 2.072 2.072 4.4-4.794 1.347 1.246z"
+                                        fill="#1d9bf0"></path>
+                                </svg>
+                                <span class="text-gray-500">@sama · Mar 16</span>
+                            </div>
+                            <div>The Codex team are hardcore builders and it really comes through in what they create.
+                                No surprise all the hardcore builders I know have switched to Codex.
+
+                                Usage of Codex is growing very fast:</div>
+                            <div class="postimg m-4 ml-0">
+                                <img class="rounded-xl"
+                                    src="https://pbs.twimg.com/media/HDjLsPxbEAAnqGl?format=png&name=small" alt="">
+                            </div>
+                            <div class="icons justify-between flex mx-4 my-4 text-sm text-gray-600">
+                                <div
+                                    class="icon flex items-center justify-center hover:text-blue-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+                                    <span class="material-symbols-outlined">
+                                        chat_bubble
+                                    </span> 1k
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center hover:text-green-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+                                    <span class="material-symbols-outlined">
+                                        repeat
+                                    </span> 1k
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center hover:text-pink-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+                                    <span class="material-symbols-outlined">
+                                        favorite
+                                    </span> 1k
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center hover:text-blue-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+                                    <span class="material-symbols-outlined">
+                                        bar_chart
+                                    </span> 1k
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="post border-[1px] border-y-gray-600 border-x-0 border-b-0">
+                    <div class="flex">
+                        <div class="image m-3">
+                            <img class="w-50 rounded-[3px]"
+                                src="assets/nvide.jpg" alt="">
+                        </div>
+                        <div class="content my-3">
+                            <div class="flex items-center">
+                                <span class="font-bold text-white hover:underline cursor-pointer">
+                                    NVIDIA AI Developer
+                                </span>
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <linearGradient gradientUnits="userSpaceOnUse" id="3-a" x1="4.411" x2="18.083"
+                                        y1="2.495" y2="21.508">
+                                        <stop offset="0" stop-color="#f4e72a"></stop>
+                                        <stop offset=".539" stop-color="#cd8105"></stop>
+                                        <stop offset=".68" stop-color="#cb7b00"></stop>
+                                        <stop offset="1" stop-color="#f4ec26"></stop>
+                                        <stop offset="1" stop-color="#f4e72a"></stop>
+                                    </linearGradient>
+                                    <linearGradient gradientUnits="userSpaceOnUse" id="3-b" x1="5.355" x2="16.361"
+                                        y1="3.395" y2="19.133">
+                                        <stop offset="0" stop-color="#f9e87f"></stop>
+                                        <stop offset=".406" stop-color="#e2b719"></stop>
+                                        <stop offset=".989" stop-color="#e2b719"></stop>
+                                    </linearGradient>
+                                    <g clip-rule="evenodd" fill-rule="evenodd">
+                                        <path
+                                            d="M13.324 3.848L11 1.6 8.676 3.848l-3.201-.453-.559 3.184L2.06 8.095 3.48 11l-1.42 2.904 2.856 1.516.559 3.184 3.201-.452L11 20.4l2.324-2.248 3.201.452.559-3.184 2.856-1.516L18.52 11l1.42-2.905-2.856-1.516-.559-3.184zm-7.09 7.575l3.428 3.428 5.683-6.206-1.347-1.247-4.4 4.795-2.072-2.072z"
+                                            fill="url(#3-a)"></path>
+                                        <path
+                                            d="M13.101 4.533L11 2.5 8.899 4.533l-2.895-.41-.505 2.88-2.583 1.37L4.2 11l-1.284 2.627 2.583 1.37.505 2.88 2.895-.41L11 19.5l2.101-2.033 2.895.41.505-2.88 2.583-1.37L17.8 11l1.284-2.627-2.583-1.37-.505-2.88zm-6.868 6.89l3.429 3.428 5.683-6.206-1.347-1.247-4.4 4.795-2.072-2.072z"
+                                            fill="url(#3-b)"></path>
+                                        <path
+                                            d="M6.233 11.423l3.429 3.428 5.65-6.17.038-.033-.005 1.398-5.683 6.206-3.429-3.429-.003-1.405.005.003z"
+                                            fill="#d18800"></path>
+                                    </g>
+                                    </g>
+                                </svg>
+                                <img class="w-[15px] h-[15px] rounded-[1px]"
+                                    src="https://pbs.twimg.com/profile_images/1828904711124078593/SRvCZSfQ_bigger.jpg"
+                                    alt="">
+                                <span class="text-gray-500">@NVIDIAAIDev · Mar 16</span>
+                            </div>
+                            <div>
+                                Today, we released Lyra 2.0, a framework for generating persistent, explorable 3D
+                                worlds at scale, from NVIDIA Research.
+                                <br>
+                                Generating large-scale, complex environments is difficult for AI models. Current models
+                                often “forget” what spaces look like and lose track of movement over time, causing
+                                objects to shift, blur, or appear inconsistent. This prevents them from creating the
+                                reliable 3D environments required for downstream simulations. Lyra 2.0 solves these
+                                issues by:
+                                <br>
+                                ✅ Maintaining per-frame 3D geometry to retrieve past frames and establish spatial
+                                correspondences
+                                <br>
+                                ✅ Using self-augmented training to correct its own temporal drifting.
+                                <br>
+                                Lyra 2.0 turns an image into a 3D world you can walk through, look back, and drop a
+                                robot into for real-time rendering, simulation, and immersive applications.
+                                <br>
+                                ➡️ Learn more: https://research.nvidia.com/labs/sil/projects/lyra2/
+                                <br>
+                                📄 Read the paper: https://arxiv.org/abs/2604.13036
+                            </div>
+                            <div class="postimg m-4 ml-0">
+                                <video class="rounded-xl" src="assets/nvidia.mp4" height="255" controls loop></video>
+                            </div>
+                            <div class="icons justify-between flex mx-4 my-4 text-sm text-gray-600">
+                                <div
+                                    class="icon flex items-center justify-center hover:text-blue-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+                                    <span class="material-symbols-outlined">
+                                        chat_bubble
+                                    </span> 1k
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center hover:text-green-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+                                    <span class="material-symbols-outlined">
+                                        repeat
+                                    </span> 1k
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center hover:text-pink-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+                                    <span class="material-symbols-outlined">
+                                        favorite
+                                    </span> 1k
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center hover:text-blue-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+                                    <span class="material-symbols-outlined">
+                                        bar_chart
+                                    </span> 1k
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="post border-[1px] border-y-gray-600 border-x-0 border-b-0">
+                    <div class="flex">
+                        <div class="image m-3">
+                            <img class="w-50" src="assets/Person (2).png" alt="">
+                        </div>
+                        <div class="content my-3">
+                            <div class="flex">
+                                <span class="font-bold text-white hover:underline cursor-pointer">
+                                    Ilya Sutskever
+                                </span>
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M20.396 11c-.018-.646-.215-1.275-.57-1.816-.354-.54-.852-.972-1.438-1.246.223-.607.27-1.264.14-1.897-.131-.634-.437-1.218-.882-1.687-.47-.445-1.053-.75-1.687-.882-.633-.13-1.29-.083-1.897.14-.273-.587-.704-1.086-1.245-1.44S11.647 1.62 11 1.604c-.646.017-1.273.213-1.813.568s-.969.854-1.24 1.44c-.608-.223-1.267-.272-1.902-.14-.635.13-1.22.436-1.69.882-.445.47-.749 1.055-.878 1.688-.13.633-.08 1.29.144 1.896-.587.274-1.087.705-1.443 1.245-.356.54-.555 1.17-.574 1.817.02.647.218 1.276.574 1.817.356.54.856.972 1.443 1.245-.224.606-.274 1.263-.144 1.896.13.634.433 1.218.877 1.688.47.443 1.054.747 1.687.878.633.132 1.29.084 1.897-.136.274.586.705 1.084 1.246 1.439.54.354 1.17.551 1.816.569.647-.016 1.276-.213 1.817-.567s.972-.854 1.245-1.44c.604.239 1.266.296 1.903.164.636-.132 1.22-.447 1.68-.907.46-.46.776-1.044.908-1.681s.075-1.299-.165-1.903c.586-.274 1.084-.705 1.439-1.246.354-.54.551-1.17.569-1.816zM9.662 14.85l-3.429-3.428 1.293-1.302 2.072 2.072 4.4-4.794 1.347 1.246z"
+                                        fill="#1d9bf0"></path>
+                                </svg>
+                                <span class="text-gray-500">@ilyasut · Feb 28</span>
+                            </div>
+                            <div>It’s extremely good that Anthropic has not backed down, and it’s siginficant that
+                                OpenAI has taken a similar stance.
+
+                                In the future, there will be much more challenging situations of this nature, and it
+                                will be critical for the relevant leaders to rise up to the occasion, for fierce
+                                competitors to put their differences aside. Good to see that happen today.</div>
+                            <div class="icons justify-between flex mx-4 my-4 text-sm text-gray-600">
+                                <div
+                                    class="icon flex items-center justify-center hover:text-blue-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+                                    <span class="material-symbols-outlined">
+                                        chat_bubble
+                                    </span> 1k
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center hover:text-green-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+                                    <span class="material-symbols-outlined">
+                                        repeat
+                                    </span> 1k
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center hover:text-pink-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+                                    <span class="material-symbols-outlined">
+                                        favorite
+                                    </span> 1k
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center hover:text-blue-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+                                    <span class="material-symbols-outlined">
+                                        bar_chart
+                                    </span> 1k
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="post border-[1px] border-y-gray-600 border-x-0 border-b-0">
+                    <div class="flex">
+                        <div class="image m-3">
+                            <img class="w-30" src="assets/Person (3).png" alt="">
+                        </div>
+                        <div class="content my-3">
+                            <div class="flex">
+                                <span class="font-bold text-white hover:underline cursor-pointer">
+                                    Andrej Karpathy
+                                </span>
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M20.396 11c-.018-.646-.215-1.275-.57-1.816-.354-.54-.852-.972-1.438-1.246.223-.607.27-1.264.14-1.897-.131-.634-.437-1.218-.882-1.687-.47-.445-1.053-.75-1.687-.882-.633-.13-1.29-.083-1.897.14-.273-.587-.704-1.086-1.245-1.44S11.647 1.62 11 1.604c-.646.017-1.273.213-1.813.568s-.969.854-1.24 1.44c-.608-.223-1.267-.272-1.902-.14-.635.13-1.22.436-1.69.882-.445.47-.749 1.055-.878 1.688-.13.633-.08 1.29.144 1.896-.587.274-1.087.705-1.443 1.245-.356.54-.555 1.17-.574 1.817.02.647.218 1.276.574 1.817.356.54.856.972 1.443 1.245-.224.606-.274 1.263-.144 1.896.13.634.433 1.218.877 1.688.47.443 1.054.747 1.687.878.633.132 1.29.084 1.897-.136.274.586.705 1.084 1.246 1.439.54.354 1.17.551 1.816.569.647-.016 1.276-.213 1.817-.567s.972-.854 1.245-1.44c.604.239 1.266.296 1.903.164.636-.132 1.22-.447 1.68-.907.46-.46.776-1.044.908-1.681s.075-1.299-.165-1.903c.586-.274 1.084-.705 1.439-1.246.354-.54.551-1.17.569-1.816zM9.662 14.85l-3.429-3.428 1.293-1.302 2.072 2.072 4.4-4.794 1.347 1.246z"
+                                        fill="#1d9bf0"></path>
+                                </svg>
+                                <span class="text-gray-500">@karpathy · Mar 20</span>
+                            </div>
+                            <div>Andy Weir showing some of the spreadsheets underlying the calculations in the book
+                                https://youtube.com/watch?v=lYHCTEnYOr4
+                                i mean, it's not quality scifi if it doesn't come with a supplementary whitepaper</div>
+                            <div class="postimg m-4 ml-0">
+                                <img class="rounded-xl"
+                                    src="https://pbs.twimg.com/media/HD1RM_XaoAAsHui?format=jpg&name=small" alt="">
+                            </div>
+                            <div class="icons justify-between flex mx-4 my-4 text-sm text-gray-600">
+                                <div
+                                    class="icon flex items-center justify-center hover:text-blue-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+                                    <span class="material-symbols-outlined">
+                                        chat_bubble
+                                    </span> 1k
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center hover:text-green-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+                                    <span class="material-symbols-outlined">
+                                        repeat
+                                    </span> 1k
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center hover:text-pink-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+                                    <span class="material-symbols-outlined">
+                                        favorite
+                                    </span> 1k
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center hover:text-blue-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+                                    <span class="material-symbols-outlined">
+                                        bar_chart
+                                    </span> 1k
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+        <div class="third w-full bg-red-5044 hidden md:block">
+            <dv class="search m-7 mt-1 flex items-center rounded-full bg-black w-[70%] border-[0.5px] border-gray-600">
+                <!-- <span class="material-symbols-outlined text-gray-500 ml-2">
+                    search
+                </span> -->
+                <input type="text" class="rounded-full bg-black text-white px-4 py-2" placeholder="Search">
+            </dv>
+
+            <div class="m-7 mt-3 rounded-xl bg-black w-[70%] border-[0.5px] border-gray-600">
+                <div class="flex gap-2 p-3 pl-5 px-3 pb-0 items-center">
+                    <div class="font-bold text-white text-[22px]">
+                        <span>Subscribe to Premium</span>
+                    </div>
+                    <div
+                        class="text-[13px] text-[#61d6a3] bg-[#004329] w-16 flex justify-center items-center rounded-[8px] h-6 font-bold">
+                        <span>50% off</span>
+                    </div>
+                </div>
+                <div class="text-white p-3 pl-5 px-3 pt-1">
+                    <span>Get rid of ads, see your analytics, boost your replies and unlock 20+ features.</span>
+                </div>
+                <div class="postbtn p-3 pl-0 pb-4  pt-1">
+                    <button
+                        class="bg-[#1d9bf0] px-6 mx-5 text-sm rounded-full py-2 text-white font-bold cursor-pointer">Subscribe</button>
+                </div>
+            </div>
+
+            <div
+                class="whats sticky top-[-160px] m-7 mb-0 bg-black w-[70%] py-5 pb-0 rounded-xl space-y-0 border-[0.5px] border-gray-600">
+                <h1 class="text-xl font-bold px-3">Whats Happening</h1>
+                <div class="item p-3 pb-0 hover:bg-[#18181864] cursor-pointer px-3">
+                    <div class="flex justify-between items-center pb-3">
+                        <div>
+                            <div class="text-sm text-[#71767b]">Trending in India</div>
+                            <div class="font-bold">#Orry</div>
+                        </div>
+                        <div class="icons justify-between flex text-gray-600">
+                            <div
+                                class="flex items-center justify-center hover:text-blue-500 hover:bg-gray-900 hover:rounded-full p-2 hover:cursor-pointer">
+                                <span class="material-symbols-outlined">
+                                    more_horiz
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item p-3 pb-0 hover:bg-[#18181864] cursor-pointer px-3">
+                    <div class="flex justify-between items-center pb-3">
+                        <div>
+                            <div class="text-sm text-[#71767b]">News · Trending</div>
+                            <div class="font-bold">#Heatwave</div>
+                        </div>
+                        <div class="icons justify-between flex text-gray-600">
+                            <div
+                                class="flex items-center justify-center hover:text-blue-500 hover:bg-gray-900 hover:rounded-full p-2 hover:cursor-pointer">
+                                <span class="material-symbols-outlined">
+                                    more_horiz
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item p-3 pb-0 hover:bg-[#18181864] cursor-pointer px-3">
+                    <div class="flex justify-between items-center pb-3">
+                        <div>
+                            <div class="text-sm text-[#71767b]">Sports · Trending</div>
+                            <div class="font-bold">#Infosys</div>
+                        </div>
+                        <div class="icons justify-between flex text-gray-600">
+                            <div
+                                class="flex items-center justify-center hover:text-blue-500 hover:bg-gray-900 hover:rounded-full p-2 hover:cursor-pointer">
+                                <span class="material-symbols-outlined">
+                                    more_horiz
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item p-3 pb-0 hover:bg-[#18181864] cursor-pointer px-3">
+                    <div class="flex justify-between items-center pb-3">
+                        <div>
+                            <div class="text-sm text-[#71767b]">Trending in India</div>
+                            <div class="font-bold">#Parliament</div>
+                        </div>
+                        <div class="icons justify-between flex text-gray-600">
+                            <div
+                                class="flex items-center justify-center hover:text-blue-500 hover:bg-gray-900 hover:rounded-full p-2 hover:cursor-pointer">
+                                <span class="material-symbols-outlined">
+                                    more_horiz
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="text-[#1d9cf0c0] hover:bg-[#18181864] cursor-pointer h-13 flex items-center px-3 text-[15px]">
+                    <span>Show More</span>
+                </div>
+            </div>
+            <div
+                class="who sticky top-59 m-7 my-5 bg-black w-[70%] py-5 pb-0 rounded-xl space-y-1 border-[0.5px] border-gray-600">
+                <h1 class="text-xl font-bold px-3">Who To Follow</h1>
+
+                <div class="item p-3 items-center gap-2 flex justify-between hover:bg-[#18181864] cursor-pointer">
+                    <div class="flex gap-3">
+                        <div class="p1"><img class="w-12" src="assets/Person (4).png" alt="Dario"></div>
+                        <div class="p2">
+                            <div class="flex">
+                                <span class="hover:underline cursor-pointer">Dario Amodei</span>
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M20.396 11c-.018-.646-.215-1.275-.57-1.816-.354-.54-.852-.972-1.438-1.246.223-.607.27-1.264.14-1.897-.131-.634-.437-1.218-.882-1.687-.47-.445-1.053-.75-1.687-.882-.633-.13-1.29-.083-1.897.14-.273-.587-.704-1.086-1.245-1.44S11.647 1.62 11 1.604c-.646.017-1.273.213-1.813.568s-.969.854-1.24 1.44c-.608-.223-1.267-.272-1.902-.14-.635.13-1.22.436-1.69.882-.445.47-.749 1.055-.878 1.688-.13.633-.08 1.29.144 1.896-.587.274-1.087.705-1.443 1.245-.356.54-.555 1.17-.574 1.817.02.647.218 1.276.574 1.817.356.54.856.972 1.443 1.245-.224.606-.274 1.263-.144 1.896.13.634.433 1.218.877 1.688.47.443 1.054.747 1.687.878.633.132 1.29.084 1.897-.136.274.586.705 1.084 1.246 1.439.54.354 1.17.551 1.816.569.647-.016 1.276-.213 1.817-.567s.972-.854 1.245-1.44c.604.239 1.266.296 1.903.164.636-.132 1.22-.447 1.68-.907.46-.46.776-1.044.908-1.681s.075-1.299-.165-1.903c.586-.274 1.084-.705 1.439-1.246.354-.54.551-1.17.569-1.816zM9.662 14.85l-3.429-3.428 1.293-1.302 2.072 2.072 4.4-4.794 1.347 1.246z"
+                                        fill="#1d9bf0"></path>
+                                </svg>
+                            </div>
+                            <div class="text-gray-500">@DarioAmodei</div>
+                        </div>
+                    </div>
+                    <div class="p3">
+                        <button
+                            class="bg-white text-black px-5 py-2 rounded-full font-bold cursor-pointer">Follow</button>
+                    </div>
+                </div>
+                <div class="item p-3 items-center gap-2 flex justify-between hover:bg-[#18181864] cursor-pointer">
+                    <div class="flex gap-3">
+                        <div class="p1"><img class="w-12" src="assets/Person (5).png" alt="Dario"></div>
+                        <div class="p2">
+                            <div class="flex">
+                                <span class="hover:underline cursor-pointer">Demis Hassabis</span>
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M20.396 11c-.018-.646-.215-1.275-.57-1.816-.354-.54-.852-.972-1.438-1.246.223-.607.27-1.264.14-1.897-.131-.634-.437-1.218-.882-1.687-.47-.445-1.053-.75-1.687-.882-.633-.13-1.29-.083-1.897.14-.273-.587-.704-1.086-1.245-1.44S11.647 1.62 11 1.604c-.646.017-1.273.213-1.813.568s-.969.854-1.24 1.44c-.608-.223-1.267-.272-1.902-.14-.635.13-1.22.436-1.69.882-.445.47-.749 1.055-.878 1.688-.13.633-.08 1.29.144 1.896-.587.274-1.087.705-1.443 1.245-.356.54-.555 1.17-.574 1.817.02.647.218 1.276.574 1.817.356.54.856.972 1.443 1.245-.224.606-.274 1.263-.144 1.896.13.634.433 1.218.877 1.688.47.443 1.054.747 1.687.878.633.132 1.29.084 1.897-.136.274.586.705 1.084 1.246 1.439.54.354 1.17.551 1.816.569.647-.016 1.276-.213 1.817-.567s.972-.854 1.245-1.44c.604.239 1.266.296 1.903.164.636-.132 1.22-.447 1.68-.907.46-.46.776-1.044.908-1.681s.075-1.299-.165-1.903c.586-.274 1.084-.705 1.439-1.246.354-.54.551-1.17.569-1.816zM9.662 14.85l-3.429-3.428 1.293-1.302 2.072 2.072 4.4-4.794 1.347 1.246z"
+                                        fill="#1d9bf0"></path>
+                                </svg>
+                            </div>
+                            <div class="text-gray-500">@demishassabis</div>
+                        </div>
+                    </div>
+                    <div class="p3">
+                        <button
+                            class="bg-white text-black px-5 py-2 rounded-full font-bold cursor-pointer">Follow</button>
+                    </div>
+                </div>
+                <div class="item p-3 items-center gap-2 flex justify-between hover:bg-[#18181864] cursor-pointer">
+                    <div class="flex gap-3">
+                        <div class="p1"><img class="w-12" src="assets/Person (7).png" alt="Dario"></div>
+                        <div class="p2">
+                            <div class="flex">
+                                <span class="hover:underline cursor-pointer">Geoffrey Hinton</span>
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M20.396 11c-.018-.646-.215-1.275-.57-1.816-.354-.54-.852-.972-1.438-1.246.223-.607.27-1.264.14-1.897-.131-.634-.437-1.218-.882-1.687-.47-.445-1.053-.75-1.687-.882-.633-.13-1.29-.083-1.897.14-.273-.587-.704-1.086-1.245-1.44S11.647 1.62 11 1.604c-.646.017-1.273.213-1.813.568s-.969.854-1.24 1.44c-.608-.223-1.267-.272-1.902-.14-.635.13-1.22.436-1.69.882-.445.47-.749 1.055-.878 1.688-.13.633-.08 1.29.144 1.896-.587.274-1.087.705-1.443 1.245-.356.54-.555 1.17-.574 1.817.02.647.218 1.276.574 1.817.356.54.856.972 1.443 1.245-.224.606-.274 1.263-.144 1.896.13.634.433 1.218.877 1.688.47.443 1.054.747 1.687.878.633.132 1.29.084 1.897-.136.274.586.705 1.084 1.246 1.439.54.354 1.17.551 1.816.569.647-.016 1.276-.213 1.817-.567s.972-.854 1.245-1.44c.604.239 1.266.296 1.903.164.636-.132 1.22-.447 1.68-.907.46-.46.776-1.044.908-1.681s.075-1.299-.165-1.903c.586-.274 1.084-.705 1.439-1.246.354-.54.551-1.17.569-1.816zM9.662 14.85l-3.429-3.428 1.293-1.302 2.072 2.072 4.4-4.794 1.347 1.246z"
+                                        fill="#1d9bf0"></path>
+                                </svg>
+                            </div>
+                            <div class="text-gray-500">@geoffreyhinton</div>
+                        </div>
+                    </div>
+                    <div class="p3">
+                        <button
+                            class="bg-white text-black px-5 py-2 rounded-full font-bold cursor-pointer">Follow</button>
+                    </div>
+                </div>
+                <div
+                    class="text-[#1d9cf0c0] hover:bg-[#18181864] cursor-pointer h-13 flex items-center px-3 text-[15px]">
+                    <span>Show More</span>
+                </div>
+            </div>
+
+            <div class="terms sticky top-[592px] text-[11px] text-gray-500 px-3 w-[60%] py-0 space-y-2 ml-9">
+                <div>
+                    <span class="hover:underline cursor-pointer mr-2">Terms of Service</span>
+                    <span>|</span>
+                    <span class="hover:underline cursor-pointer mr-2 ml-2">Privacy Policy</span>
+                    <span>|</span>
+                    <span class="hover:underline cursor-pointer mr-2 ml-2">Cookie Policy</span>
+                    <span>|</span>
+                </div>
+                <div class="flex gap-3">
+                    <span class="hover:underline cursor-pointer">Accessibility</span>
+                    <span>|</span>
+                    <span class="hover:underline cursor-pointer">Ads info</span>
+                    <span>|</span>
+                    <div class="flex">
+                        <span class="hover:underline cursor-pointer">More</span>
+                        <span class="flex items-center">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M3 12c0-1.1.9-2 2-2s2 .9 2 2-.9 2-2 2-2-.9-2-2zm9 2c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm7 0c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2z"
+                                    fill="#71767b"></path>
+                            </svg>
+                        </span>
+                    </div>
+                    <span class="hover:underline cursor-pointer">© 2026 X Corp.</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
